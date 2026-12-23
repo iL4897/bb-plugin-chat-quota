@@ -1,0 +1,42 @@
+{
+  "name": "bb-plugin-chat-quota",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "quota",
+    "rate-limit",
+    "claude-code",
+    "codex",
+    "antigravity"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Chat Quota",
+    "description": "See how much of your Claude Code, ChatGPT (Codex) and Antigravity limits you have used, right beside the model picker.",
+    "branding": {
+      "icon": "ChartColumn"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "bbMarketplace": {
+    "category": "token-usage-and-limits",
+    "screenshots": [
+      "./screenshots/usage-and-resets.png",
+      "./screenshots/bars.png"
+    ]
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "private": true
+}
